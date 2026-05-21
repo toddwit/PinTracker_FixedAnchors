@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Arduino build artifacts
+*.elf
+*.hex
+*.bin
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PlatformIO (for later)
+.pio/
+.platformio/
+
+# Logs
+*.log
